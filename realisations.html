@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisations — MVR World</title>
+<meta name="description" content="Explorez les visites virtuelles 360° réalisées par MVR World pour les hôtels, riads, espaces commerciaux, biens immobiliers et lieux culturels.">
+<meta name="theme-color" content="#090909">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090909;--panel:#11110f;--iv:#f4eee4;--dim:rgba(244,238,228,.68);--gold:#c7a36d;--line:rgba(215,190,145,.17)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--iv);font-family:Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(22px,5vw,68px);border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(9,9,9,.9);backdrop-filter:blur(16px);z-index:10}
+.brand{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.04em}.mark{width:35px;height:27px;color:var(--gold)}
+.nav a.back{font-size:10px;color:var(--gold);border:1px solid rgba(199,163,109,.55);padding:9px 15px;border-radius:30px}
+.hero{padding:76px 24px 44px;max-width:1280px;margin:auto}.eyebrow{color:var(--gold);font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+h1{font:500 clamp(42px,6vw,72px)/.95 "Cormorant Garamond",Georgia,serif;letter-spacing:-.04em;margin:14px 0 12px;max-width:700px}
+.hero p{font-size:13px;line-height:1.8;color:var(--dim);max-width:570px;margin:0}
+.catalog{max-width:1280px;margin:0 auto;padding:0 24px 90px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 28px}
+.filter{border:1px solid var(--line);color:var(--dim);background:transparent;padding:9px 14px;border-radius:30px;font-size:10px;transition:.2s}
+.filter:hover,.filter.active{color:#17140e;background:var(--gold);border-color:var(--gold)}
+.group{margin:35px 0 45px}.group-head{display:flex;align-items:end;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:16px}
+h2{font:500 29px/1 "Cormorant Garamond",Georgia,serif;margin:0}.count{color:var(--gold);font-size:9px;letter-spacing:.14em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.project{display:block;min-width:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);transition:transform .25s,border-color .25s,filter .25s}
+.project:hover{transform:translateY(-3px);border-color:rgba(199,163,109,.55);filter:brightness(1.06)}
+.visual{position:relative;aspect-ratio:1.55/1;background:#1a1712 center/cover no-repeat;overflow:hidden}
+.visual img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}.project:hover .visual img{transform:scale(1.035)}
+.visual:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(4,4,4,.56));pointer-events:none}
+.open{position:absolute;z-index:2;right:12px;bottom:11px;border:1px solid rgba(245,238,228,.55);padding:7px 10px;border-radius:30px;color:white;font-size:9px;background:rgba(8,8,8,.35);backdrop-filter:blur(8px)}
+.meta{padding:14px 15px 16px}.meta small{display:block;color:var(--gold);font-size:8px;letter-spacing:.13em;text-transform:uppercase;margin-bottom:7px}.meta h3{font:500 17px/1.2 "Cormorant Garamond",Georgia,serif;margin:0;color:var(--iv)}
+.empty{display:none;color:var(--dim);font-size:12px;padding:28px 0}
+.foot{border-top:1px solid var(--line);padding:26px 24px;text-align:center;color:var(--dim);font-size:10px}.foot a{color:var(--gold)}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:54px}}
+@media(max-width:520px){.nav{height:60px;padding:0 17px}.brand{font-size:10px}.mark{width:30px}.nav a.back{font-size:9px;padding:8px 11px}.hero{padding:48px 19px 30px}.catalog{padding:0 19px 65px}.grid{grid-template-columns:1fr;gap:12px}.group{margin:25px 0 34px}.visual{aspect-ratio:1.65/1}.group-head h2{font-size:26px}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 52 34" aria-hidden="true"><path d="M2 29 15 5l11 15L37 5l13 24M8 29 17 12l9 11 11-11 8 17" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg><span>MVR WORLD</span></a>
+  <a class="back" href="index.html">← Retour au site</a>
+</nav>
+<header class="hero"><div class="eyebrow">MVR WORLD · PORTFOLIO</div><h1>Des lieux à découvrir.<br>Des expériences à parcourir.</h1><p>Explorez une sélection de visites virtuelles réalisées pour des établissements et des espaces de différents univers. Ouvrez une réalisation pour entrer dans la visite 360°.</p></header>
+<main class="catalog">
+  <div class="filters" role="group" aria-label="Filtrer les réalisations">
+    <button class="filter active" data-filter="Tous les projets">Tous les projets</button>
+    <button class="filter" data-filter="Tourisme & hôtellerie">Hôtellerie & riads</button>
+    <button class="filter" data-filter="Commerce & retail connecté">Commerce & retail</button>
+    <button class="filter" data-filter="Immobilier">Immobilier</button>
+    <button class="filter" data-filter="Art, culture & patrimoine">Culture & patrimoine</button>
+  </div>
+  <div id="groups"></div><p id="empty" class="empty">Aucun projet dans cette catégorie pour le moment.</p>
+</main>
+<footer class="foot">Un projet à présenter autrement ? <a href="index.html#contact">Parlons de votre établissement.</a></footer>
+<script>
+const projects=[{"category": "Tourisme & hôtellerie", "name": "Gardenia Boutique & Hôtel", "type": "hotel", "model": "vu5QmahMTG9", "query": "play=1&brand=0&title=0&help=0&lang=fr"}, {"category": "Tourisme & hôtellerie", "name": "Meeting Room GARDENIA", "type": "meet", "model": "jTuDnymtoB3", "query": "play=1&brand=0&title=0&help=0&lang=fr"}, {"category": "Tourisme & hôtellerie", "name": "Riad Dar Zouhour", "type": "riad", "model": "yM9LAvTsCuR", "query": "play=1&brand=0&title=0&help=0&lang=fr"}, {"category": "Tourisme & hôtellerie", "name": "Future Media Initiative | Sofitel Jardin des Roses", "type": "hotel", "model": "KYE264e3sBL", "query": ""}, {"category": "Tourisme & hôtellerie", "name": "Gîte Paradis Aït Bouguemaz | Morocco's Happy Valley", "type": "gite", "model": "JEQiQaGFWw4", "query": "play=1&brand=0&title=0&help=0&lang=fr"}, {"category": "Commerce & retail connecté", "name": "Hilton Car | Showroom", "type": "show", "model": "6WKPhjeNSbR", "query": ""}, {"category": "Commerce & retail connecté", "name": "Hilton Car Agdal", "type": "comm", "model": "WcCZVDjGXat", "query": "play=1&brand=0&title=0&help=0&lang=fr"}, {"category": "Commerce & retail connecté", "name": "Hilton Car | Hangar Rabat", "type": "hangar", "model": "5HDVxQ6cE6C", "query": "play=1"}, {"category": "Commerce & retail connecté", "name": "Le Mall du Carrousel | By MVR World", "type": "mall", "model": "dDRtFhAbS72", "query": ""}, {"category": "Commerce & retail connecté", "name": "Street & Sweet Market | Au Mall du Carrousel", "type": "comm", "model": "KtAJAdsWjyU", "query": ""}, {"category": "Immobilier", "name": "Salon Immo in VR | By MVR World", "type": "salon", "model": "U7oPDbWHY4B", "query": ""}, {"category": "Immobilier", "name": "Immobilier | Visite virtuelle", "type": "prop", "model": "SjiDCJHiToi", "query": "play=1&lang=fr"}, {"category": "Art, culture & patrimoine", "name": "Souk Es Sabbate | Rabat", "type": "souk", "model": "RPJQMpEQBUm", "query": "play=1&brand=0&title=0&help=0&lang=fr"}, {"category": "Art, culture & patrimoine", "name": "Musée Mohammed VI d'Art Moderne et Contemporain", "type": "museum", "model": "DchDb4UBZge", "query": "play=1&brand=0&title=0&help=0&lang=fr"}, {"category": "Art, culture & patrimoine", "name": "Mosquée Badr | مسجد بدر", "type": "mosque", "model": "RBE27na67vF", "query": ""}];
+const fallback=['https://images.unsplash.com/photo-1790419683322-b08a7050c424?auto=format&fit=crop&w=2400&q=85','https://images.unsplash.com/photo-1750859464437-b66433efd869?auto=format&fit=crop&w=2400&q=85','https://images.unsplash.com/photo-1750859464437-b66433efd869?auto=format&fit=crop&w=2400&q=85','https://images.unsplash.com/photo-1790419683322-b08a7050c424?auto=format&fit=crop&w=2400&q=85'];
+const typeNames={hotel:'Hôtel',meet:'Salle de réunion',riad:'Riad',gite:'Gîte',show:'Showroom',comm:'Espace commercial',hangar:'Hangar',mall:'Centre commercial',salon:'Salon immobilier',prop:'Visite immobilière',souk:'Marché traditionnel',museum:'Musée',mosque:'Mosquée'};
+const order=['Tourisme & hôtellerie','Commerce & retail connecté','Immobilier','Art, culture & patrimoine'];
+const groups=document.getElementById('groups');
+function modelUrl(p){return 'https://my.matterport.com/show/?m='+p.model+(p.query?'&'+p.query:'');}
+function render(filter='Tous les projets'){
+ groups.innerHTML='';let total=0;
+ order.forEach((category,groupIndex)=>{
+   if(filter!=='Tous les projets'&&filter!==category)return;
+   const items=projects.filter(p=>p.category===category);if(!items.length)return;total+=items.length;
+   const section=document.createElement('section');section.className='group';
+   const head=document.createElement('div');head.className='group-head';
+   const title=document.createElement('h2');title.textContent=category;
+   const count=document.createElement('span');count.className='count';count.textContent=String(items.length).padStart(2,'0')+' PROJETS';
+   head.append(title,count);section.append(head);
+   const grid=document.createElement('div');grid.className='grid';
+   items.forEach((p,i)=>{
+     const a=document.createElement('a');a.className='project';a.href=modelUrl(p);a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','Ouvrir la visite 360° : '+p.name);
+     const v=document.createElement('div');v.className='visual';v.style.backgroundImage='url("'+fallback[(groupIndex+i)%fallback.length]+'")';
+     const im=new Image();im.alt='';im.loading='lazy';im.onerror=()=>im.remove();im.src='https://my.matterport.com/api/v1/player/models/'+p.model+'/thumb';v.append(im);
+     const tag=document.createElement('span');tag.className='open';tag.textContent='Explorer en 360° ↗';v.append(tag);
+     const meta=document.createElement('div');meta.className='meta';const small=document.createElement('small');small.textContent=typeNames[p.type]||'Visite immersive';const h=document.createElement('h3');h.textContent=p.name;meta.append(small,h);a.append(v,meta);grid.append(a);
+   });
+   section.append(grid);groups.append(section);
+ });
+ document.getElementById('empty').style.display=total?'none':'block';
+}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render(b.dataset.filter);}));
+render();
+</script>
+</body></html>
